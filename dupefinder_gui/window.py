@@ -111,7 +111,7 @@ class MainWindow:
         frame.grid(row=3, column=0, sticky="ew", padx=8, pady=(4, 8))
         frame.columnconfigure(0, weight=1)
 
-        self.message_box = tk.Text(frame, height=7, wrap="word", state="disabled")
+        self.message_box = tk.Text(frame, height=7, wrap="word", state="disabled", font="TkDefaultFont")
         self.message_box.grid(row=0, column=0, sticky="ew")
         scroll = ttk.Scrollbar(frame, orient="vertical", command=self.message_box.yview)
         scroll.grid(row=0, column=1, sticky="ns")
