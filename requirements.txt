@@ -1,0 +1,3 @@
+# The scanning engine only uses Python's standard library.
+# These packages are needed to develop and test it.
+pytest>=8.0
