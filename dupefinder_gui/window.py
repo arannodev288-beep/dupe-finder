@@ -25,7 +25,7 @@ KEEP = "KEEP"
 
 
 class MainWindow:
-    def __init__(self, root: tk.Tk, controller: AppController | None = None) -> None:
+    def __init__(self, root: tk.Tk | tk.Toplevel, controller: AppController | None = None) -> None:
         self.root = root
         self.app = controller or AppController()
         self._busy = False
